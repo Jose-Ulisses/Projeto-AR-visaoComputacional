@@ -1,0 +1,65 @@
+{
+  "compilerOptions": {
+    "allowJs": true,
+    "isolatedModules": true,
+    "lib": [
+      "es2021"
+    ],
+    "module": "commonjs",
+    "noEmit": true,
+    "paths": {
+      "*": [
+        "./Assets/*",
+        "./Packages/*",
+        "./Cache/TypeScript/Src/Packages/*"
+      ],
+      "Easy Lens/Lens Components/Eye Color_5.11.0.lsc/*": [
+        "./Assets/Easy Lens/Lens Components/Eye Color_5.11.0.lsc/*",
+        "./Cache/TypeScript/Src/Assets/Easy Lens/Lens Components/Eye Color_5.11.0.lsc/*"
+      ],
+      "Easy Lens/Lens Components/Face Events_5.12.lsc/*": [
+        "./Assets/Easy Lens/Lens Components/Face Events_5.12.lsc/*",
+        "./Cache/TypeScript/Src/Assets/Easy Lens/Lens Components/Face Events_5.12.lsc/*"
+      ],
+      "Easy Lens/Lens Components/FaceLandmarks_5.13.0.lsc/*": [
+        "./Assets/Easy Lens/Lens Components/FaceLandmarks_5.13.0.lsc/*",
+        "./Cache/TypeScript/Src/Assets/Easy Lens/Lens Components/FaceLandmarks_5.13.0.lsc/*"
+      ],
+      "Easy Lens/Lens Components/Tween.lsc/*": [
+        "./Assets/Easy Lens/Lens Components/Tween.lsc/*",
+        "./Cache/TypeScript/Src/Assets/Easy Lens/Lens Components/Tween.lsc/*"
+      ],
+      "Easy Lens/Lens Components/Tween.lsc/TweenManager (1).lspkg/*": [
+        "./Assets/Easy Lens/Lens Components/Tween.lsc/TweenManager (1).lspkg/*",
+        "./Cache/TypeScript/Src/Assets/Easy Lens/Lens Components/Tween.lsc/TweenManager (1).lspkg/*"
+      ],
+      "Easy Lens/Lens Components/Tween.lsc/TweenManager (1).lspkg/Tween/Tween.lsc/*": [
+        "./Assets/Easy Lens/Lens Components/Tween.lsc/TweenManager (1).lspkg/Tween/Tween.lsc/*",
+        "./Cache/TypeScript/Src/Assets/Easy Lens/Lens Components/Tween.lsc/TweenManager (1).lspkg/Tween/Tween.lsc/*"
+      ],
+      "Easy Lens/Lens Components/Tween.lsc/TweenManager (1).lspkg/Tween/TweenManager.lsc/*": [
+        "./Assets/Easy Lens/Lens Components/Tween.lsc/TweenManager (1).lspkg/Tween/TweenManager.lsc/*",
+        "./Cache/TypeScript/Src/Assets/Easy Lens/Lens Components/Tween.lsc/TweenManager (1).lspkg/Tween/TweenManager.lsc/*"
+      ]
+    },
+    "skipDefaultLibCheck": true,
+    "target": "es2021",
+    "types": []
+  },
+  "exclude": [
+    "node_modules/typescript/lib/lib.dom.d.ts"
+  ],
+  "include": [
+    "./Cache/TypeScript/lib/LensifyTS/Declarations/**/*.d.ts",
+    "./Assets/**/*.ts",
+    "./Packages/**/*.ts",
+    "./Cache/TypeScript/Src/Packages/**/*.ts",
+    "./Cache/TypeScript/Src/Assets/Easy Lens/Lens Components/Tween.lsc/TweenManager (1).lspkg/Tween/Tween.lsc/**/*.ts",
+    "./Cache/TypeScript/Src/Assets/Easy Lens/Lens Components/FaceLandmarks_5.13.0.lsc/**/*.ts",
+    "./Cache/TypeScript/Src/Assets/Easy Lens/Lens Components/Tween.lsc/**/*.ts",
+    "./Cache/TypeScript/Src/Assets/Easy Lens/Lens Components/Tween.lsc/TweenManager (1).lspkg/**/*.ts",
+    "./Cache/TypeScript/Src/Assets/Easy Lens/Lens Components/Tween.lsc/TweenManager (1).lspkg/Tween/TweenManager.lsc/**/*.ts",
+    "./Cache/TypeScript/Src/Assets/Easy Lens/Lens Components/Eye Color_5.11.0.lsc/**/*.ts",
+    "./Cache/TypeScript/Src/Assets/Easy Lens/Lens Components/Face Events_5.12.lsc/**/*.ts"
+  ]
+}

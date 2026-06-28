@@ -1,0 +1,45 @@
+- !<AssetImportMetadata/fc87a00c-19a8-4881-b345-12396db389d3>
+  ImportedAssetIds:
+    JavaScriptAsset: !<reference> f70f15e7-3904-4fd7-b0f1-2cb2fe003c7f
+  ImporterName: JavaScriptAssetImporter
+  PrimaryAsset: !<reference> f70f15e7-3904-4fd7-b0f1-2cb2fe003c7f
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    USE_EASY_LENS: ""
+  AssetDataMap:
+    JavaScriptAsset: !<own> fd92c898-4dbd-4314-9dc6-91114e69b5a6
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<ScriptAssetData/fd92c898-4dbd-4314-9dc6-91114e69b5a6>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  ComponentUid: 57f35012-8472-4450-861f-d12b7ea00820
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    eyeColor: false
+    faceLandmarks: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - faceLandmarks: !<reference.ScriptComponent> 00000000-0000-0000-0000-000000000000
+      eyeColor: !<reference.ScriptComponent> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
